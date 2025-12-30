@@ -1,0 +1,22 @@
+.text
+.global _start
+
+_start:
+    ADD X0, X1, X2
+    ADDI X1, X3, 5
+
+    SUB X2, X1, X0
+    SUBI X3, X1, 3
+    SUBI X1, X1, 3
+
+    LDR X3, X1, X2
+    LDRI X0, X1, 1
+
+    STR X2, X1, X3
+    STRI X1, X3, 8
+
+.data
+    len: .int 1
+    len: .int 15
+    len: .int 255
+    len: .int 20
